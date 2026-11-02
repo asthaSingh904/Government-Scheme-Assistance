@@ -1,0 +1,6 @@
+streamlit
+pymupdf
+fastembed
+qdrant-client
+numpy
+ollama
