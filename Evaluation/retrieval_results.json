@@ -1,0 +1,4369 @@
+{
+  "collection_name": "government_schemes_page_aware",
+  "embedding_model": "intfloat/multilingual-e5-large",
+  "total_answerable_questions": 58,
+  "top_k": 10,
+  "recall_at_5": 0.6034,
+  "recall_at_10": 0.6897,
+  "mrr": 0.3781,
+  "results": [
+    {
+      "id": "GS001",
+      "question": "What is the minimum postgraduate percentage required for the National Fellowship for ST students?",
+      "expected_sources": [
+        {
+          "document": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 5
+        }
+      ],
+      "first_relevant_rank": null,
+      "recall_at_5": false,
+      "recall_at_10": false,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 4,
+          "score": 0.8422358323103931
+        },
+        {
+          "rank": 2,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 17,
+          "score": 0.8211801745269612
+        },
+        {
+          "rank": 3,
+          "source": "CSSS_GUIDLINES_07022024_updated.txt",
+          "page": 2,
+          "score": 0.8091216088615907
+        },
+        {
+          "rank": 4,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 6,
+          "score": 0.807835691521139
+        },
+        {
+          "rank": 5,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 13,
+          "score": 0.8074630277523451
+        },
+        {
+          "rank": 6,
+          "source": "NEC_1234_G.txt",
+          "page": 8,
+          "score": 0.8072338086336948
+        },
+        {
+          "rank": 7,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 9,
+          "score": 0.8067325408862552
+        },
+        {
+          "rank": 8,
+          "source": "NEC_1234_G.txt",
+          "page": 2,
+          "score": 0.8064382745351915
+        },
+        {
+          "rank": 9,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 13,
+          "score": 0.8063767312165031
+        },
+        {
+          "rank": 10,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 18,
+          "score": 0.8041623792251466
+        }
+      ]
+    },
+    {
+      "id": "GS002",
+      "question": "Does the National Fellowship for ST students impose a family-income ceiling?",
+      "expected_sources": [
+        {
+          "document": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 5
+        }
+      ],
+      "first_relevant_rank": null,
+      "recall_at_5": false,
+      "recall_at_10": false,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 4,
+          "score": 0.831708419076608
+        },
+        {
+          "rank": 2,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 4,
+          "score": 0.8264597966647498
+        },
+        {
+          "rank": 3,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 17,
+          "score": 0.8251094703095004
+        },
+        {
+          "rank": 4,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 15,
+          "score": 0.8190891395814559
+        },
+        {
+          "rank": 5,
+          "source": "Labour_Ministry_Guidelines_of_scholarhsips schemes.txt",
+          "page": 1,
+          "score": 0.8171821818236849
+        },
+        {
+          "rank": 6,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 3,
+          "score": 0.8142568619594113
+        },
+        {
+          "rank": 7,
+          "source": "DEPDGuidelines.txt",
+          "page": 10,
+          "score": 0.8135139578103213
+        },
+        {
+          "rank": 8,
+          "source": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 4,
+          "score": 0.8134249379724401
+        },
+        {
+          "rank": 9,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1,
+          "score": 0.8104840925509891
+        },
+        {
+          "rank": 10,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 3,
+          "score": 0.8100411675661949
+        }
+      ]
+    },
+    {
+      "id": "GS003",
+      "question": "What is the maximum age for National Fellowship applicants, and on what date is it assessed?",
+      "expected_sources": [
+        {
+          "document": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 5
+        }
+      ],
+      "first_relevant_rank": null,
+      "recall_at_5": false,
+      "recall_at_10": false,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 4,
+          "score": 0.8328663032866834
+        },
+        {
+          "rank": 2,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 2,
+          "score": 0.8264887007017119
+        },
+        {
+          "rank": 3,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 18,
+          "score": 0.8224563774570866
+        },
+        {
+          "rank": 4,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 4,
+          "score": 0.8216821853434282
+        },
+        {
+          "rank": 5,
+          "source": "DEPDGuidelines.txt",
+          "page": 29,
+          "score": 0.8194975107010841
+        },
+        {
+          "rank": 6,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 3,
+          "score": 0.8188166327832284
+        },
+        {
+          "rank": 7,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 13,
+          "score": 0.8171287512434997
+        },
+        {
+          "rank": 8,
+          "source": "DEPDGuidelines.txt",
+          "page": 23,
+          "score": 0.8165562499886936
+        },
+        {
+          "rank": 9,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 9,
+          "score": 0.8163098192501119
+        },
+        {
+          "rank": 10,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 3,
+          "score": 0.8148774749127312
+        }
+      ]
+    },
+    {
+      "id": "GS004",
+      "question": "What is the annual number of fresh National Fellowships mentioned in the guidelines?",
+      "expected_sources": [
+        {
+          "document": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 5
+        }
+      ],
+      "first_relevant_rank": null,
+      "recall_at_5": false,
+      "recall_at_10": false,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 13,
+          "score": 0.8211691277786248
+        },
+        {
+          "rank": 2,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 2,
+          "score": 0.8207749648509821
+        },
+        {
+          "rank": 3,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 2,
+          "score": 0.8198498455221832
+        },
+        {
+          "rank": 4,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 3,
+          "score": 0.8189648047839176
+        },
+        {
+          "rank": 5,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 4,
+          "score": 0.8188493935535681
+        },
+        {
+          "rank": 6,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 1,
+          "score": 0.8152990845980521
+        },
+        {
+          "rank": 7,
+          "source": "NEC_1234_G.txt",
+          "page": 12,
+          "score": 0.8108489374596666
+        },
+        {
+          "rank": 8,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 4,
+          "score": 0.809781970658682
+        },
+        {
+          "rank": 9,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 3,
+          "score": 0.8067240233590834
+        },
+        {
+          "rank": 10,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 15,
+          "score": 0.8049115236430865
+        }
+      ]
+    },
+    {
+      "id": "GS005",
+      "question": "What is the family-income ceiling for the separate National Scholarship for ST students?",
+      "expected_sources": [
+        {
+          "document": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 17
+        }
+      ],
+      "first_relevant_rank": 1,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 17,
+          "score": 0.8487450177518429
+        },
+        {
+          "rank": 2,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 4,
+          "score": 0.8471422258682371
+        },
+        {
+          "rank": 3,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 15,
+          "score": 0.8402418318706637
+        },
+        {
+          "rank": 4,
+          "source": "Labour_Ministry_Guidelines_of_scholarhsips schemes.txt",
+          "page": 1,
+          "score": 0.8396596085348249
+        },
+        {
+          "rank": 5,
+          "source": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 4,
+          "score": 0.8372469151566964
+        },
+        {
+          "rank": 6,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1,
+          "score": 0.8364099860352437
+        },
+        {
+          "rank": 7,
+          "source": "DEPDGuidelines.txt",
+          "page": 10,
+          "score": 0.8304699954327803
+        },
+        {
+          "rank": 8,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 18,
+          "score": 0.8290006125651196
+        },
+        {
+          "rank": 9,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 5,
+          "score": 0.8287715825630155
+        },
+        {
+          "rank": 10,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 1,
+          "score": 0.8277002716528481
+        }
+      ]
+    },
+    {
+      "id": "GS006",
+      "question": "Name two documents required for a fresh National Scholarship application for ST students.",
+      "expected_sources": [
+        {
+          "document": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 20
+        }
+      ],
+      "first_relevant_rank": 1,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 20,
+          "score": 0.841907565354693
+        },
+        {
+          "rank": 2,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 17,
+          "score": 0.8331179205480073
+        },
+        {
+          "rank": 3,
+          "source": "DEPDGuidelines.txt",
+          "page": 29,
+          "score": 0.8315155652548702
+        },
+        {
+          "rank": 4,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 4,
+          "score": 0.8250646924472831
+        },
+        {
+          "rank": 5,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 17,
+          "score": 0.8249146429733633
+        },
+        {
+          "rank": 6,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 3,
+          "score": 0.8243169022124774
+        },
+        {
+          "rank": 7,
+          "source": "DEPDGuidelines.txt",
+          "page": 23,
+          "score": 0.8223093843099797
+        },
+        {
+          "rank": 8,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 9,
+          "score": 0.8211248966468709
+        },
+        {
+          "rank": 9,
+          "source": "NEC_1234_G.txt",
+          "page": 10,
+          "score": 0.8200024591158066
+        },
+        {
+          "rank": 10,
+          "source": "MORB_GL.txt",
+          "page": 14,
+          "score": 0.8194749104150372
+        }
+      ]
+    },
+    {
+      "id": "GS007",
+      "question": "What is the annual family-income ceiling for the Top Class College Education scheme for OBC, EBC and DNT students?",
+      "expected_sources": [
+        {
+          "document": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 1
+        }
+      ],
+      "first_relevant_rank": 2,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 3,
+          "score": 0.8635034342503267
+        },
+        {
+          "rank": 2,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 1,
+          "score": 0.8632877564201006
+        },
+        {
+          "rank": 3,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 33,
+          "score": 0.8550406617824938
+        },
+        {
+          "rank": 4,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 30,
+          "score": 0.8543891424109866
+        },
+        {
+          "rank": 5,
+          "source": "DEPDGuidelines.txt",
+          "page": 10,
+          "score": 0.836108195448791
+        },
+        {
+          "rank": 6,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 3,
+          "score": 0.8349043504946047
+        },
+        {
+          "rank": 7,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 2,
+          "score": 0.8347122819026935
+        },
+        {
+          "rank": 8,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 3,
+          "score": 0.8343361433428533
+        },
+        {
+          "rank": 9,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 4,
+          "score": 0.8331208246842798
+        },
+        {
+          "rank": 10,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 16,
+          "score": 0.8328158834204556
+        }
+      ]
+    },
+    {
+      "id": "GS008",
+      "question": "Which categories of students are covered by the Top Class College Education scheme for OBC, EBC and DNT students?",
+      "expected_sources": [
+        {
+          "document": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 1
+        }
+      ],
+      "first_relevant_rank": 2,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 3,
+          "score": 0.8611229082426148
+        },
+        {
+          "rank": 2,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 1,
+          "score": 0.8586023954953018
+        },
+        {
+          "rank": 3,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 30,
+          "score": 0.8538766786041616
+        },
+        {
+          "rank": 4,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 33,
+          "score": 0.8534716400468649
+        },
+        {
+          "rank": 5,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 2,
+          "score": 0.8310796944556453
+        },
+        {
+          "rank": 6,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 2,
+          "score": 0.830735895952394
+        },
+        {
+          "rank": 7,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 16,
+          "score": 0.8291826057637135
+        },
+        {
+          "rank": 8,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 2,
+          "score": 0.8267192302297874
+        },
+        {
+          "rank": 9,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 34,
+          "score": 0.8262311769606041
+        },
+        {
+          "rank": 10,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 3,
+          "score": 0.8248704620997904
+        }
+      ]
+    },
+    {
+      "id": "GS009",
+      "question": "What minimum marks are required for renewal under the Central Sector Scheme of Scholarship for College and University Students?",
+      "expected_sources": [
+        {
+          "document": "CSSS_GUIDLINES_07022024_updated.txt",
+          "page": 2
+        }
+      ],
+      "first_relevant_rank": 2,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "G_1197_3001.txt",
+          "page": 2,
+          "score": 0.8497568025127368
+        },
+        {
+          "rank": 2,
+          "source": "CSSS_GUIDLINES_07022024_updated.txt",
+          "page": 2,
+          "score": 0.8496327612205643
+        },
+        {
+          "rank": 3,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 2,
+          "score": 0.8409443879150885
+        },
+        {
+          "rank": 4,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 1,
+          "score": 0.8374468110477129
+        },
+        {
+          "rank": 5,
+          "source": "NEC_1234_G.txt",
+          "page": 10,
+          "score": 0.8353773998663272
+        },
+        {
+          "rank": 6,
+          "source": "MoMA_MCM_2018-20.txt",
+          "page": 5,
+          "score": 0.8349916050441863
+        },
+        {
+          "rank": 7,
+          "source": "MORB_GL.txt",
+          "page": 4,
+          "score": 0.8342280944876888
+        },
+        {
+          "rank": 8,
+          "source": "NEC_1234_G.txt",
+          "page": 5,
+          "score": 0.8329610822010736
+        },
+        {
+          "rank": 9,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 36,
+          "score": 0.8320870863674771
+        },
+        {
+          "rank": 10,
+          "source": "NEC_1234_G.txt",
+          "page": 11,
+          "score": 0.8317994078996533
+        }
+      ]
+    },
+    {
+      "id": "GS010",
+      "question": "What is the family-income ceiling under CSSS?",
+      "expected_sources": [
+        {
+          "document": "CSSS_GUIDLINES_07022024_updated.txt",
+          "page": 2
+        }
+      ],
+      "first_relevant_rank": null,
+      "recall_at_5": false,
+      "recall_at_10": false,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 3,
+          "score": 0.8139090799008738
+        },
+        {
+          "rank": 2,
+          "source": "Labour_Ministry_Guidelines_of_scholarhsips schemes.txt",
+          "page": 1,
+          "score": 0.8101481660553984
+        },
+        {
+          "rank": 3,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 4,
+          "score": 0.8101474752623321
+        },
+        {
+          "rank": 4,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 15,
+          "score": 0.809712161709147
+        },
+        {
+          "rank": 5,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 18,
+          "score": 0.8081854759632954
+        },
+        {
+          "rank": 6,
+          "source": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 4,
+          "score": 0.8057234576184416
+        },
+        {
+          "rank": 7,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 3,
+          "score": 0.802304019753291
+        },
+        {
+          "rank": 8,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1,
+          "score": 0.798644864517644
+        },
+        {
+          "rank": 9,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 4,
+          "score": 0.7958795222352801
+        },
+        {
+          "rank": 10,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 1,
+          "score": 0.7880766036502254
+        }
+      ]
+    },
+    {
+      "id": "GS011",
+      "question": "Under the disability Post-Matric Scholarship guideline, what monthly maintenance allowance is specified for hostellers and day scholars?",
+      "expected_sources": [
+        {
+          "document": "DEPDGuidelines_1.txt",
+          "page": 8
+        }
+      ],
+      "first_relevant_rank": 7,
+      "recall_at_5": false,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "DEPDGuidelines.txt",
+          "page": 15,
+          "score": 0.8777705887422061
+        },
+        {
+          "rank": 2,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 7,
+          "score": 0.8482502423263403
+        },
+        {
+          "rank": 3,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 10,
+          "score": 0.846652067048414
+        },
+        {
+          "rank": 4,
+          "source": "DEPDGuidelines.txt",
+          "page": 26,
+          "score": 0.8460265723032796
+        },
+        {
+          "rank": 5,
+          "source": "DEPDGuidelines.txt",
+          "page": 20,
+          "score": 0.8433573395610898
+        },
+        {
+          "rank": 6,
+          "source": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 6,
+          "score": 0.8412830372578135
+        },
+        {
+          "rank": 7,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 8,
+          "score": 0.8401873304314194
+        },
+        {
+          "rank": 8,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 12,
+          "score": 0.8391284275341355
+        },
+        {
+          "rank": 9,
+          "source": "MoMA_Post_Matric_2018-20.txt",
+          "page": 3,
+          "score": 0.8379262155849578
+        },
+        {
+          "rank": 10,
+          "source": "DEPDGuidelines.txt",
+          "page": 33,
+          "score": 0.8355975673238003
+        }
+      ]
+    },
+    {
+      "id": "GS012",
+      "question": "Can a student use the disability Top Class Education Scholarship for a distance-learning or part-time course?",
+      "expected_sources": [
+        {
+          "document": "DEPDGuidelines_1.txt",
+          "page": 9
+        }
+      ],
+      "first_relevant_rank": 2,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 3,
+          "score": 0.8500603231418491
+        },
+        {
+          "rank": 2,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 9,
+          "score": 0.846020650927108
+        },
+        {
+          "rank": 3,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 4,
+          "score": 0.8413996362165086
+        },
+        {
+          "rank": 4,
+          "source": "DEPDGuidelines.txt",
+          "page": 3,
+          "score": 0.8340766112372714
+        },
+        {
+          "rank": 5,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 4,
+          "score": 0.8325592003859319
+        },
+        {
+          "rank": 6,
+          "source": "DEPDGuidelines.txt",
+          "page": 27,
+          "score": 0.8300068968150371
+        },
+        {
+          "rank": 7,
+          "source": "CSSS_GUIDLINES_07022024_updated.txt",
+          "page": 2,
+          "score": 0.8249349261312855
+        },
+        {
+          "rank": 8,
+          "source": "DEPDGuidelines.txt",
+          "page": 1,
+          "score": 0.8234096324133149
+        },
+        {
+          "rank": 9,
+          "source": "DEPDGuidelines.txt",
+          "page": 8,
+          "score": 0.8232053269380025
+        },
+        {
+          "rank": 10,
+          "source": "DEPDGuidelines.txt",
+          "page": 10,
+          "score": 0.8214452739731017
+        }
+      ]
+    },
+    {
+      "id": "GS013",
+      "question": "How is the disability Top Class Education Scholarship paid to beneficiaries?",
+      "expected_sources": [
+        {
+          "document": "DEPDGuidelines.txt",
+          "page": 30
+        }
+      ],
+      "first_relevant_rank": null,
+      "recall_at_5": false,
+      "recall_at_10": false,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 3,
+          "score": 0.8474828443004188
+        },
+        {
+          "rank": 2,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 9,
+          "score": 0.8408856471823483
+        },
+        {
+          "rank": 3,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 4,
+          "score": 0.8404253923561741
+        },
+        {
+          "rank": 4,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 12,
+          "score": 0.839440648237103
+        },
+        {
+          "rank": 5,
+          "source": "DEPDGuidelines.txt",
+          "page": 10,
+          "score": 0.8391186644824622
+        },
+        {
+          "rank": 6,
+          "source": "DEPDGuidelines.txt",
+          "page": 27,
+          "score": 0.8361258082980604
+        },
+        {
+          "rank": 7,
+          "source": "DEPDGuidelines.txt",
+          "page": 3,
+          "score": 0.8354411486893072
+        },
+        {
+          "rank": 8,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 4,
+          "score": 0.8315803116923941
+        },
+        {
+          "rank": 9,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 4,
+          "score": 0.8295305619855058
+        },
+        {
+          "rank": 10,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 10,
+          "score": 0.8269571402473954
+        }
+      ]
+    },
+    {
+      "id": "GS014",
+      "question": "If a student permanently belongs to one state but studies in another, which state's slot is used under the disability Top Class scheme?",
+      "expected_sources": [
+        {
+          "document": "DEPDGuidelines.txt",
+          "page": 30
+        }
+      ],
+      "first_relevant_rank": 2,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 10,
+          "score": 0.8365740938121666
+        },
+        {
+          "rank": 2,
+          "source": "DEPDGuidelines.txt",
+          "page": 30,
+          "score": 0.8318403497493199
+        },
+        {
+          "rank": 3,
+          "source": "CSSS_GUIDLINES_07022024_updated.txt",
+          "page": 2,
+          "score": 0.8205430826167978
+        },
+        {
+          "rank": 4,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 4,
+          "score": 0.8012823870008315
+        },
+        {
+          "rank": 5,
+          "source": "DEPDGuidelines.txt",
+          "page": 27,
+          "score": 0.8007343735986241
+        },
+        {
+          "rank": 6,
+          "source": "PM_USPY(SSSJKL)SchemeSpecifications.txt",
+          "page": 3,
+          "score": 0.8000042506995422
+        },
+        {
+          "rank": 7,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 11,
+          "score": 0.796857053859481
+        },
+        {
+          "rank": 8,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 7,
+          "score": 0.7956701698798531
+        },
+        {
+          "rank": 9,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 9,
+          "score": 0.795644437211811
+        },
+        {
+          "rank": 10,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 10,
+          "score": 0.7950755611706326
+        }
+      ]
+    },
+    {
+      "id": "GS015",
+      "question": "What percentage of slots are reserved for girls under the disability Top Class scheme?",
+      "expected_sources": [
+        {
+          "document": "DEPDGuidelines.txt",
+          "page": 30
+        }
+      ],
+      "first_relevant_rank": 2,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "CSSS_GUIDLINES_07022024_updated.txt",
+          "page": 2,
+          "score": 0.8298163788545284
+        },
+        {
+          "rank": 2,
+          "source": "DEPDGuidelines.txt",
+          "page": 30,
+          "score": 0.8258747196984648
+        },
+        {
+          "rank": 3,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 33,
+          "score": 0.8209431133333054
+        },
+        {
+          "rank": 4,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 1,
+          "score": 0.8155832679362394
+        },
+        {
+          "rank": 5,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 6,
+          "score": 0.8155159399507634
+        },
+        {
+          "rank": 6,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 10,
+          "score": 0.8135205770626927
+        },
+        {
+          "rank": 7,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 2,
+          "score": 0.8107345729469392
+        },
+        {
+          "rank": 8,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 34,
+          "score": 0.8089650464300671
+        },
+        {
+          "rank": 9,
+          "source": "DEPDGuidelines.txt",
+          "page": 27,
+          "score": 0.8071187057351692
+        },
+        {
+          "rank": 10,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 30,
+          "score": 0.8054063628362786
+        }
+      ]
+    },
+    {
+      "id": "GS016",
+      "question": "Who is the Prime Minister's Scholarship Scheme (PMSS) for CAPFs, Assam Rifles and police personnel intended to benefit?",
+      "expected_sources": [
+        {
+          "document": "G_1197_3001.txt",
+          "page": 7
+        }
+      ],
+      "first_relevant_rank": 7,
+      "recall_at_5": false,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "G_1197_3001.txt",
+          "page": 2,
+          "score": 0.8779689694526855
+        },
+        {
+          "rank": 2,
+          "source": "MORB_GL.txt",
+          "page": 2,
+          "score": 0.8536716264091997
+        },
+        {
+          "rank": 3,
+          "source": "G_1197_3001.txt",
+          "page": 1,
+          "score": 0.8528443525458919
+        },
+        {
+          "rank": 4,
+          "source": "G_1197_3001.txt",
+          "page": 9,
+          "score": 0.8505480211083623
+        },
+        {
+          "rank": 5,
+          "source": "G_1197_3001.txt",
+          "page": 6,
+          "score": 0.8455793846467768
+        },
+        {
+          "rank": 6,
+          "source": "G_1197_3001.txt",
+          "page": 4,
+          "score": 0.8452556498069788
+        },
+        {
+          "rank": 7,
+          "source": "G_1197_3001.txt",
+          "page": 7,
+          "score": 0.8451820181922698
+        },
+        {
+          "rank": 8,
+          "source": "G_1197_3001.txt",
+          "page": 8,
+          "score": 0.8331170577360225
+        },
+        {
+          "rank": 9,
+          "source": "MORB_GL.txt",
+          "page": 3,
+          "score": 0.8315964167718801
+        },
+        {
+          "rank": 10,
+          "source": "G_1197_3001.txt",
+          "page": 15,
+          "score": 0.8304416845580505
+        }
+      ]
+    },
+    {
+      "id": "GS017",
+      "question": "What minimum marks are required for initial sanction under the PMSS for RPF/RPSF wards?",
+      "expected_sources": [
+        {
+          "document": "MORB_GL.txt",
+          "page": 4
+        }
+      ],
+      "first_relevant_rank": 1,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "MORB_GL.txt",
+          "page": 4,
+          "score": 0.8488674830086882
+        },
+        {
+          "rank": 2,
+          "source": "MORB_GL.txt",
+          "page": 2,
+          "score": 0.8418272915257501
+        },
+        {
+          "rank": 3,
+          "source": "MORB_GL.txt",
+          "page": 8,
+          "score": 0.8326034457404348
+        },
+        {
+          "rank": 4,
+          "source": "G_1197_3001.txt",
+          "page": 4,
+          "score": 0.8316742716646377
+        },
+        {
+          "rank": 5,
+          "source": "G_1197_3001.txt",
+          "page": 2,
+          "score": 0.8304901170868184
+        },
+        {
+          "rank": 6,
+          "source": "MORB_GL.txt",
+          "page": 25,
+          "score": 0.823298401041231
+        },
+        {
+          "rank": 7,
+          "source": "MORB_GL.txt",
+          "page": 6,
+          "score": 0.816970066932086
+        },
+        {
+          "rank": 8,
+          "source": "G_1197_3001.txt",
+          "page": 6,
+          "score": 0.8166620263456614
+        },
+        {
+          "rank": 9,
+          "source": "MORB_GL.txt",
+          "page": 3,
+          "score": 0.815803121574824
+        },
+        {
+          "rank": 10,
+          "source": "MORB_GL.txt",
+          "page": 23,
+          "score": 0.8127179921357738
+        }
+      ]
+    },
+    {
+      "id": "GS018",
+      "question": "Which authorities verify applications under the PMSS for RPF/RPSF wards?",
+      "expected_sources": [
+        {
+          "document": "MORB_GL.txt",
+          "page": 5
+        }
+      ],
+      "first_relevant_rank": null,
+      "recall_at_5": false,
+      "recall_at_10": false,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "MORB_GL.txt",
+          "page": 8,
+          "score": 0.8454444969651911
+        },
+        {
+          "rank": 2,
+          "source": "MORB_GL.txt",
+          "page": 2,
+          "score": 0.8437809651742209
+        },
+        {
+          "rank": 3,
+          "source": "MORB_GL.txt",
+          "page": 23,
+          "score": 0.8312444317017903
+        },
+        {
+          "rank": 4,
+          "source": "MORB_GL.txt",
+          "page": 6,
+          "score": 0.8306026633504735
+        },
+        {
+          "rank": 5,
+          "source": "G_1197_3001.txt",
+          "page": 9,
+          "score": 0.8299056502192207
+        },
+        {
+          "rank": 6,
+          "source": "MORB_GL.txt",
+          "page": 25,
+          "score": 0.8289721150763766
+        },
+        {
+          "rank": 7,
+          "source": "G_1197_3001.txt",
+          "page": 6,
+          "score": 0.825652929823344
+        },
+        {
+          "rank": 8,
+          "source": "MORB_GL.txt",
+          "page": 4,
+          "score": 0.825397042589511
+        },
+        {
+          "rank": 9,
+          "source": "G_1197_3001.txt",
+          "page": 9,
+          "score": 0.8236173940611775
+        },
+        {
+          "rank": 10,
+          "source": "G_1197_3001.txt",
+          "page": 8,
+          "score": 0.8210016191306411
+        }
+      ]
+    },
+    {
+      "id": "GS019",
+      "question": "Which workers' children are covered by the Ministry of Labour and Employment education assistance scheme?",
+      "expected_sources": [
+        {
+          "document": "Labour_Ministry_Guidelines_of_scholarhsips schemes.txt",
+          "page": 1
+        }
+      ],
+      "first_relevant_rank": 1,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "Labour_Ministry_Guidelines_of_scholarhsips schemes.txt",
+          "page": 1,
+          "score": 0.8134096954837421
+        },
+        {
+          "rank": 2,
+          "source": "Labour_Ministry_Guidelines_of_scholarhsips schemes.txt",
+          "page": 4,
+          "score": 0.787605033087798
+        },
+        {
+          "rank": 3,
+          "source": "Labour_Ministry_Guidelines_of_scholarhsips schemes.txt",
+          "page": 3,
+          "score": 0.7777840965481971
+        },
+        {
+          "rank": 4,
+          "source": "Labour_Ministry_Guidelines_of_scholarhsips schemes.txt",
+          "page": 2,
+          "score": 0.7751656014689663
+        },
+        {
+          "rank": 5,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 2,
+          "score": 0.7744211536591437
+        },
+        {
+          "rank": 6,
+          "source": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 2,
+          "score": 0.7728078387331252
+        },
+        {
+          "rank": 7,
+          "source": "Labour_Ministry_Guidelines_of_scholarhsips schemes.txt",
+          "page": 1,
+          "score": 0.7706796344042075
+        },
+        {
+          "rank": 8,
+          "source": "G_1197_3001.txt",
+          "page": 2,
+          "score": 0.7704388705206108
+        },
+        {
+          "rank": 9,
+          "source": "DEPDGuidelines.txt",
+          "page": 1,
+          "score": 0.7692331982917432
+        },
+        {
+          "rank": 10,
+          "source": "PM_USPY(SSSJKL)SchemeSpecifications.txt",
+          "page": 1,
+          "score": 0.7683279054385127
+        }
+      ]
+    },
+    {
+      "id": "GS020",
+      "question": "Are students studying through correspondence eligible for the Ministry of Labour and Employment education assistance scheme?",
+      "expected_sources": [
+        {
+          "document": "Labour_Ministry_Guidelines_of_scholarhsips schemes.txt",
+          "page": 1
+        }
+      ],
+      "first_relevant_rank": 1,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "Labour_Ministry_Guidelines_of_scholarhsips schemes.txt",
+          "page": 1,
+          "score": 0.8289931657831731
+        },
+        {
+          "rank": 2,
+          "source": "Labour_Ministry_Guidelines_of_scholarhsips schemes.txt",
+          "page": 1,
+          "score": 0.8187672193735352
+        },
+        {
+          "rank": 3,
+          "source": "Labour_Ministry_Guidelines_of_scholarhsips schemes.txt",
+          "page": 2,
+          "score": 0.8164227114264734
+        },
+        {
+          "rank": 4,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 15,
+          "score": 0.8146206126966172
+        },
+        {
+          "rank": 5,
+          "source": "DEPDGuidelines.txt",
+          "page": 1,
+          "score": 0.8127812553727733
+        },
+        {
+          "rank": 6,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 14,
+          "score": 0.8093134017580823
+        },
+        {
+          "rank": 7,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 8,
+          "score": 0.8083760240564024
+        },
+        {
+          "rank": 8,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 4,
+          "score": 0.8078889452048081
+        },
+        {
+          "rank": 9,
+          "source": "DEPDGuidelines.txt",
+          "page": 18,
+          "score": 0.8077278703822804
+        },
+        {
+          "rank": 10,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 22,
+          "score": 0.8069196964440428
+        }
+      ]
+    },
+    {
+      "id": "GS021",
+      "question": "Which courses are eligible under the Prime Minister's Scholarship Scheme for RPF/RPSF wards?",
+      "expected_sources": [
+        {
+          "document": "MORB_GL.txt",
+          "page": 3
+        }
+      ],
+      "first_relevant_rank": 3,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "MORB_GL.txt",
+          "page": 2,
+          "score": 0.882568637059876
+        },
+        {
+          "rank": 2,
+          "source": "G_1197_3001.txt",
+          "page": 2,
+          "score": 0.8464064413479504
+        },
+        {
+          "rank": 3,
+          "source": "MORB_GL.txt",
+          "page": 3,
+          "score": 0.8397551936889187
+        },
+        {
+          "rank": 4,
+          "source": "G_1197_3001.txt",
+          "page": 1,
+          "score": 0.8382057300632162
+        },
+        {
+          "rank": 5,
+          "source": "MORB_GL.txt",
+          "page": 4,
+          "score": 0.8349575523891993
+        },
+        {
+          "rank": 6,
+          "source": "MORB_GL.txt",
+          "page": 8,
+          "score": 0.8309708654599648
+        },
+        {
+          "rank": 7,
+          "source": "G_1197_3001.txt",
+          "page": 4,
+          "score": 0.8260111823646634
+        },
+        {
+          "rank": 8,
+          "source": "Labour_Ministry_Guidelines_of_scholarhsips schemes.txt",
+          "page": 1,
+          "score": 0.8237102299020211
+        },
+        {
+          "rank": 9,
+          "source": "DEPDGuidelines.txt",
+          "page": 18,
+          "score": 0.8201632519492907
+        },
+        {
+          "rank": 10,
+          "source": "MORB_GL.txt",
+          "page": 6,
+          "score": 0.8198361425257321
+        }
+      ]
+    },
+    {
+      "id": "GS022",
+      "question": "Are master's degree courses eligible under the PMSS for RPF/RPSF wards?",
+      "expected_sources": [
+        {
+          "document": "MORB_GL.txt",
+          "page": 3
+        }
+      ],
+      "first_relevant_rank": 2,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "MORB_GL.txt",
+          "page": 2,
+          "score": 0.8528674119048203
+        },
+        {
+          "rank": 2,
+          "source": "MORB_GL.txt",
+          "page": 3,
+          "score": 0.8462310291316512
+        },
+        {
+          "rank": 3,
+          "source": "MORB_GL.txt",
+          "page": 25,
+          "score": 0.8426837728119592
+        },
+        {
+          "rank": 4,
+          "source": "G_1197_3001.txt",
+          "page": 6,
+          "score": 0.8425440552901275
+        },
+        {
+          "rank": 5,
+          "source": "G_1197_3001.txt",
+          "page": 2,
+          "score": 0.8367505509677178
+        },
+        {
+          "rank": 6,
+          "source": "MORB_GL.txt",
+          "page": 4,
+          "score": 0.8359377407257089
+        },
+        {
+          "rank": 7,
+          "source": "G_1197_3001.txt",
+          "page": 4,
+          "score": 0.831536500999662
+        },
+        {
+          "rank": 8,
+          "source": "G_1197_3001.txt",
+          "page": 3,
+          "score": 0.8311709337061582
+        },
+        {
+          "rank": 9,
+          "source": "MORB_GL.txt",
+          "page": 8,
+          "score": 0.8288611951522878
+        },
+        {
+          "rank": 10,
+          "source": "MORB_GL.txt",
+          "page": 23,
+          "score": 0.8270371148994573
+        }
+      ]
+    },
+    {
+      "id": "GS023",
+      "question": "What are the minimum marks and maximum family income for the Merit-cum-Means Scholarship for minority students?",
+      "expected_sources": [
+        {
+          "document": "MoMA_MCM_2018-20.txt",
+          "page": 1
+        }
+      ],
+      "first_relevant_rank": 3,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "MoMA_MCM_2018-20.txt",
+          "page": 4,
+          "score": 0.8491591874820259
+        },
+        {
+          "rank": 2,
+          "source": "MoMA_MCM_2018-20.txt",
+          "page": 5,
+          "score": 0.8463354465594732
+        },
+        {
+          "rank": 3,
+          "source": "MoMA_MCM_2018-20.txt",
+          "page": 1,
+          "score": 0.8357665218281385
+        },
+        {
+          "rank": 4,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1,
+          "score": 0.8304447704730658
+        },
+        {
+          "rank": 5,
+          "source": "MoMA_Pre_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.8298503515471598
+        },
+        {
+          "rank": 6,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 15,
+          "score": 0.8295188204582242
+        },
+        {
+          "rank": 7,
+          "source": "MoMA_Post_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.82772384976389
+        },
+        {
+          "rank": 8,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 4,
+          "score": 0.827024815801948
+        },
+        {
+          "rank": 9,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 3,
+          "score": 0.8265454339131422
+        },
+        {
+          "rank": 10,
+          "source": "MoMA_Pre_Matric_2018-20.txt",
+          "page": 2,
+          "score": 0.8250543549022082
+        }
+      ]
+    },
+    {
+      "id": "GS024",
+      "question": "What share of Merit-cum-Means scholarships is earmarked for girls in each minority community in a State/UT?",
+      "expected_sources": [
+        {
+          "document": "MoMA_MCM_2018-20.txt",
+          "page": 1
+        }
+      ],
+      "first_relevant_rank": 2,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "MoMA_Pre_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.8682594844580573
+        },
+        {
+          "rank": 2,
+          "source": "MoMA_MCM_2018-20.txt",
+          "page": 1,
+          "score": 0.8650899329854562
+        },
+        {
+          "rank": 3,
+          "source": "MoMA_Post_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.8633609726201816
+        },
+        {
+          "rank": 4,
+          "source": "MoMA_MCM_2018-20.txt",
+          "page": 1,
+          "score": 0.8521274809214905
+        },
+        {
+          "rank": 5,
+          "source": "MoMA_Pre_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.836811445178064
+        },
+        {
+          "rank": 6,
+          "source": "MoMA_Post_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.8241067482117712
+        },
+        {
+          "rank": 7,
+          "source": "MoMA_MCM_2018-20.txt",
+          "page": 4,
+          "score": 0.8155938609428539
+        },
+        {
+          "rank": 8,
+          "source": "MoMA_Pre_Matric_2018-20.txt",
+          "page": 2,
+          "score": 0.8130994437146548
+        },
+        {
+          "rank": 9,
+          "source": "CSSS_GUIDLINES_07022024_updated.txt",
+          "page": 1,
+          "score": 0.8116957394995791
+        },
+        {
+          "rank": 10,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 1,
+          "score": 0.807912123221242
+        }
+      ]
+    },
+    {
+      "id": "GS025",
+      "question": "What marks are required for renewal under the Merit-cum-Means minority scholarship?",
+      "expected_sources": [
+        {
+          "document": "MoMA_MCM_2018-20.txt",
+          "page": 2
+        }
+      ],
+      "first_relevant_rank": null,
+      "recall_at_5": false,
+      "recall_at_10": false,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "MoMA_MCM_2018-20.txt",
+          "page": 4,
+          "score": 0.8367508045785153
+        },
+        {
+          "rank": 2,
+          "source": "G_1197_3001.txt",
+          "page": 2,
+          "score": 0.8316590515099884
+        },
+        {
+          "rank": 3,
+          "source": "MoMA_MCM_2018-20.txt",
+          "page": 5,
+          "score": 0.8256703618539945
+        },
+        {
+          "rank": 4,
+          "source": "MoMA_MCM_2018-20.txt",
+          "page": 1,
+          "score": 0.8256166488821693
+        },
+        {
+          "rank": 5,
+          "source": "MoMA_Post_Matric_2018-20.txt",
+          "page": 4,
+          "score": 0.8214029901537256
+        },
+        {
+          "rank": 6,
+          "source": "MoMA_MCM_2018-20.txt",
+          "page": 5,
+          "score": 0.8175880285389101
+        },
+        {
+          "rank": 7,
+          "source": "MoMA_Post_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.8154525053110708
+        },
+        {
+          "rank": 8,
+          "source": "MoMA_Pre_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.8138580175341611
+        },
+        {
+          "rank": 9,
+          "source": "MoMA_Pre_Matric_2018-20.txt",
+          "page": 2,
+          "score": 0.8117158022591467
+        },
+        {
+          "rank": 10,
+          "source": "CSSS_GUIDLINES_07022024_updated.txt",
+          "page": 2,
+          "score": 0.8057285649400006
+        }
+      ]
+    },
+    {
+      "id": "GS026",
+      "question": "What is the annual family-income ceiling for the minority Post-Matric Scholarship in the supplied guideline?",
+      "expected_sources": [
+        {
+          "document": "MoMA_Post_Matric_2018-20.txt",
+          "page": 1
+        }
+      ],
+      "first_relevant_rank": 5,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 15,
+          "score": 0.849509106685507
+        },
+        {
+          "rank": 2,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 18,
+          "score": 0.8391142867253658
+        },
+        {
+          "rank": 3,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 7,
+          "score": 0.8350299100034198
+        },
+        {
+          "rank": 4,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1,
+          "score": 0.8332621876280077
+        },
+        {
+          "rank": 5,
+          "source": "MoMA_Post_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.8309331519934332
+        },
+        {
+          "rank": 6,
+          "source": "MoMA_Post_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.8297895759930654
+        },
+        {
+          "rank": 7,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 1,
+          "score": 0.8288202287833761
+        },
+        {
+          "rank": 8,
+          "source": "MoMA_Pre_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.8287897157471732
+        },
+        {
+          "rank": 9,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 11,
+          "score": 0.82806755773644
+        },
+        {
+          "rank": 10,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 7,
+          "score": 0.8256489969295123
+        }
+      ]
+    },
+    {
+      "id": "GS027",
+      "question": "Are certificate courses and courses shorter than one year covered by the minority Post-Matric Scholarship guideline?",
+      "expected_sources": [
+        {
+          "document": "MoMA_Post_Matric_2018-20.txt",
+          "page": 1
+        }
+      ],
+      "first_relevant_rank": 2,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "DEPDGuidelines.txt",
+          "page": 18,
+          "score": 0.8238849743573804
+        },
+        {
+          "rank": 2,
+          "source": "MoMA_Post_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.8230078662062723
+        },
+        {
+          "rank": 3,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 2,
+          "score": 0.8181828522849184
+        },
+        {
+          "rank": 4,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 8,
+          "score": 0.8159749632752606
+        },
+        {
+          "rank": 5,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 1,
+          "score": 0.815682726971845
+        },
+        {
+          "rank": 6,
+          "source": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 1,
+          "score": 0.8126809502631691
+        },
+        {
+          "rank": 7,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 3,
+          "score": 0.8126687860479545
+        },
+        {
+          "rank": 8,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 12,
+          "score": 0.8106839099548371
+        },
+        {
+          "rank": 9,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 1,
+          "score": 0.8106676030187525
+        },
+        {
+          "rank": 10,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 16,
+          "score": 0.8099183124504231
+        }
+      ]
+    },
+    {
+      "id": "GS028",
+      "question": "How many marks are required for renewal under the minority Post-Matric Scholarship?",
+      "expected_sources": [
+        {
+          "document": "MoMA_Post_Matric_2018-20.txt",
+          "page": 3
+        }
+      ],
+      "first_relevant_rank": null,
+      "recall_at_5": false,
+      "recall_at_10": false,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "MoMA_Post_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.8372988497901077
+        },
+        {
+          "rank": 2,
+          "source": "MoMA_Pre_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.832444787182222
+        },
+        {
+          "rank": 3,
+          "source": "G_1197_3001.txt",
+          "page": 2,
+          "score": 0.8311826301534901
+        },
+        {
+          "rank": 4,
+          "source": "DEPDGuidelines.txt",
+          "page": 18,
+          "score": 0.8301237557609379
+        },
+        {
+          "rank": 5,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 1,
+          "score": 0.8272238050254839
+        },
+        {
+          "rank": 6,
+          "source": "MoMA_Post_Matric_2018-20.txt",
+          "page": 4,
+          "score": 0.8268665460718201
+        },
+        {
+          "rank": 7,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 18,
+          "score": 0.8211545255887559
+        },
+        {
+          "rank": 8,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 7,
+          "score": 0.8203945952725584
+        },
+        {
+          "rank": 9,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 14,
+          "score": 0.8200137365308747
+        },
+        {
+          "rank": 10,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 11,
+          "score": 0.8181174662313291
+        }
+      ]
+    },
+    {
+      "id": "GS029",
+      "question": "What is the annual family-income ceiling for the minority Pre-Matric Scholarship in the supplied guideline?",
+      "expected_sources": [
+        {
+          "document": "MoMA_Pre_Matric_2018-20.txt",
+          "page": 1
+        }
+      ],
+      "first_relevant_rank": 2,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 15,
+          "score": 0.8367962985139588
+        },
+        {
+          "rank": 2,
+          "source": "MoMA_Pre_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.83637128942298
+        },
+        {
+          "rank": 3,
+          "source": "DEPDGuidelines.txt",
+          "page": 14,
+          "score": 0.8362928044080211
+        },
+        {
+          "rank": 4,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 18,
+          "score": 0.8343312491475109
+        },
+        {
+          "rank": 5,
+          "source": "DEPDGuidelines.txt",
+          "page": 15,
+          "score": 0.8330361741268733
+        },
+        {
+          "rank": 6,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 7,
+          "score": 0.8318962287945664
+        },
+        {
+          "rank": 7,
+          "source": "MoMA_Post_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.8306233654047858
+        },
+        {
+          "rank": 8,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1,
+          "score": 0.8304061821399723
+        },
+        {
+          "rank": 9,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 11,
+          "score": 0.8290124349755923
+        },
+        {
+          "rank": 10,
+          "source": "MoMA_Pre_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.8287088278420809
+        }
+      ]
+    },
+    {
+      "id": "GS030",
+      "question": "What minimum marks are required for the minority Pre-Matric Scholarship?",
+      "expected_sources": [
+        {
+          "document": "MoMA_Pre_Matric_2018-20.txt",
+          "page": 1
+        }
+      ],
+      "first_relevant_rank": 1,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "MoMA_Pre_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.8532587751338072
+        },
+        {
+          "rank": 2,
+          "source": "DEPDGuidelines.txt",
+          "page": 14,
+          "score": 0.8345799480511347
+        },
+        {
+          "rank": 3,
+          "source": "MoMA_Post_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.8344507806813402
+        },
+        {
+          "rank": 4,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 7,
+          "score": 0.8243432438055067
+        },
+        {
+          "rank": 5,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 3,
+          "score": 0.8211434807423296
+        },
+        {
+          "rank": 6,
+          "source": "DEPDGuidelines.txt",
+          "page": 15,
+          "score": 0.820730951175306
+        },
+        {
+          "rank": 7,
+          "source": "MoMA_MCM_2018-20.txt",
+          "page": 1,
+          "score": 0.8201585996754924
+        },
+        {
+          "rank": 8,
+          "source": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 2,
+          "score": 0.8200873914375085
+        },
+        {
+          "rank": 9,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 11,
+          "score": 0.8196952240837547
+        },
+        {
+          "rank": 10,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 2,
+          "score": 0.8174087333390523
+        }
+      ]
+    },
+    {
+      "id": "GS031",
+      "question": "What percentage of minority Pre-Matric scholarships is earmarked for girls?",
+      "expected_sources": [
+        {
+          "document": "MoMA_Pre_Matric_2018-20.txt",
+          "page": 1
+        }
+      ],
+      "first_relevant_rank": 1,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "MoMA_Pre_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.8591217023549911
+        },
+        {
+          "rank": 2,
+          "source": "MoMA_Post_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.8509102135256551
+        },
+        {
+          "rank": 3,
+          "source": "MoMA_Pre_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.8465295877068966
+        },
+        {
+          "rank": 4,
+          "source": "MoMA_MCM_2018-20.txt",
+          "page": 1,
+          "score": 0.8370182699295027
+        },
+        {
+          "rank": 5,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1,
+          "score": 0.8341562629524967
+        },
+        {
+          "rank": 6,
+          "source": "MoMA_Post_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.8336674036370617
+        },
+        {
+          "rank": 7,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 11,
+          "score": 0.8312921858046154
+        },
+        {
+          "rank": 8,
+          "source": "DEPDGuidelines.txt",
+          "page": 14,
+          "score": 0.827349849841077
+        },
+        {
+          "rank": 9,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 18,
+          "score": 0.82149138586539
+        },
+        {
+          "rank": 10,
+          "source": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 2,
+          "score": 0.8197793538572272
+        }
+      ]
+    },
+    {
+      "id": "GS032",
+      "question": "Which levels of study are eligible under the NEC Merit Scholarship rules?",
+      "expected_sources": [
+        {
+          "document": "NEC_1234_G.txt",
+          "page": 2
+        }
+      ],
+      "first_relevant_rank": null,
+      "recall_at_5": false,
+      "recall_at_10": false,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "NEC_1234_G.txt",
+          "page": 7,
+          "score": 0.8751024075856069
+        },
+        {
+          "rank": 2,
+          "source": "NEC_1234_G.txt",
+          "page": 1,
+          "score": 0.8618317036153461
+        },
+        {
+          "rank": 3,
+          "source": "NEC_1234_G.txt",
+          "page": 5,
+          "score": 0.8388934486279699
+        },
+        {
+          "rank": 4,
+          "source": "NEC_1234_G.txt",
+          "page": 11,
+          "score": 0.8382420068610504
+        },
+        {
+          "rank": 5,
+          "source": "NEC_1234_G.txt",
+          "page": 5,
+          "score": 0.8350656692785785
+        },
+        {
+          "rank": 6,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 3,
+          "score": 0.8276200304960608
+        },
+        {
+          "rank": 7,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 3,
+          "score": 0.8238964215670842
+        },
+        {
+          "rank": 8,
+          "source": "NEC_1234_G.txt",
+          "page": 12,
+          "score": 0.822354028475428
+        },
+        {
+          "rank": 9,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 1,
+          "score": 0.821786845760298
+        },
+        {
+          "rank": 10,
+          "source": "NEC_1234_G.txt",
+          "page": 8,
+          "score": 0.8207419681438612
+        }
+      ]
+    },
+    {
+      "id": "GS033",
+      "question": "Is there a category-, religion- or gender-based reservation under the NEC Merit Scholarship?",
+      "expected_sources": [
+        {
+          "document": "NEC_1234_G.txt",
+          "page": 4
+        }
+      ],
+      "first_relevant_rank": 5,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "NEC_1234_G.txt",
+          "page": 7,
+          "score": 0.838910711319584
+        },
+        {
+          "rank": 2,
+          "source": "NEC_1234_G.txt",
+          "page": 1,
+          "score": 0.8307629100972935
+        },
+        {
+          "rank": 3,
+          "source": "DEPDGuidelines.txt",
+          "page": 30,
+          "score": 0.8194866120718594
+        },
+        {
+          "rank": 4,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1,
+          "score": 0.8166642368280348
+        },
+        {
+          "rank": 5,
+          "source": "NEC_1234_G.txt",
+          "page": 4,
+          "score": 0.8135115973581493
+        },
+        {
+          "rank": 6,
+          "source": "NEC_1234_G.txt",
+          "page": 5,
+          "score": 0.8115404691946695
+        },
+        {
+          "rank": 7,
+          "source": "MoMA_MCM_2018-20.txt",
+          "page": 1,
+          "score": 0.8111218583383787
+        },
+        {
+          "rank": 8,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 10,
+          "score": 0.8107148927568364
+        },
+        {
+          "rank": 9,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 3,
+          "score": 0.8103238212570418
+        },
+        {
+          "rank": 10,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 2,
+          "score": 0.8101064700324954
+        }
+      ]
+    },
+    {
+      "id": "GS034",
+      "question": "How many levels of application verification are specified under the NEC Merit Scholarship?",
+      "expected_sources": [
+        {
+          "document": "NEC_1234_G.txt",
+          "page": 3
+        }
+      ],
+      "first_relevant_rank": 4,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "NEC_1234_G.txt",
+          "page": 7,
+          "score": 0.8466857189332682
+        },
+        {
+          "rank": 2,
+          "source": "NEC_1234_G.txt",
+          "page": 9,
+          "score": 0.8368235668930812
+        },
+        {
+          "rank": 3,
+          "source": "NEC_1234_G.txt",
+          "page": 1,
+          "score": 0.8339371852344395
+        },
+        {
+          "rank": 4,
+          "source": "NEC_1234_G.txt",
+          "page": 3,
+          "score": 0.8313640299438281
+        },
+        {
+          "rank": 5,
+          "source": "NEC_1234_G.txt",
+          "page": 8,
+          "score": 0.8308264443815103
+        },
+        {
+          "rank": 6,
+          "source": "NEC_1234_G.txt",
+          "page": 9,
+          "score": 0.8245055871567066
+        },
+        {
+          "rank": 7,
+          "source": "NEC_1234_G.txt",
+          "page": 5,
+          "score": 0.8233989530245878
+        },
+        {
+          "rank": 8,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 3,
+          "score": 0.8209373734430283
+        },
+        {
+          "rank": 9,
+          "source": "DEPDGuidelines.txt",
+          "page": 23,
+          "score": 0.8182849586031167
+        },
+        {
+          "rank": 10,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 3,
+          "score": 0.8175901930642282
+        }
+      ]
+    },
+    {
+      "id": "GS035",
+      "question": "What is the tie-breaker if two NEC Merit Scholarship applicants have the same merit?",
+      "expected_sources": [
+        {
+          "document": "NEC_1234_G.txt",
+          "page": 3
+        }
+      ],
+      "first_relevant_rank": 5,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "NEC_1234_G.txt",
+          "page": 7,
+          "score": 0.8327942667402266
+        },
+        {
+          "rank": 2,
+          "source": "NEC_1234_G.txt",
+          "page": 1,
+          "score": 0.825381581171851
+        },
+        {
+          "rank": 3,
+          "source": "DEPDGuidelines.txt",
+          "page": 30,
+          "score": 0.8166137609430193
+        },
+        {
+          "rank": 4,
+          "source": "NEC_1234_G.txt",
+          "page": 5,
+          "score": 0.8071860807644654
+        },
+        {
+          "rank": 5,
+          "source": "NEC_1234_G.txt",
+          "page": 3,
+          "score": 0.8062955364973907
+        },
+        {
+          "rank": 6,
+          "source": "DEPDGuidelines.txt",
+          "page": 23,
+          "score": 0.804450901030565
+        },
+        {
+          "rank": 7,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 3,
+          "score": 0.8043632649147807
+        },
+        {
+          "rank": 8,
+          "source": "DEPDGuidelines.txt",
+          "page": 16,
+          "score": 0.80420638959647
+        },
+        {
+          "rank": 9,
+          "source": "NEC_1234_G.txt",
+          "page": 10,
+          "score": 0.802295979247631
+        },
+        {
+          "rank": 10,
+          "source": "NEC_1234_G.txt",
+          "page": 9,
+          "score": 0.8004181410473019
+        }
+      ]
+    },
+    {
+      "id": "GS036",
+      "question": "Which broad categories are targeted by the National Overseas Scholarship scheme applicable from 2026-27?",
+      "expected_sources": [
+        {
+          "document": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 1
+        }
+      ],
+      "first_relevant_rank": 1,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 1,
+          "score": 0.8508090425177914
+        },
+        {
+          "rank": 2,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 4,
+          "score": 0.839180302809692
+        },
+        {
+          "rank": 3,
+          "source": "DEPDGuidelines.txt",
+          "page": 9,
+          "score": 0.8349914892310251
+        },
+        {
+          "rank": 4,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 17,
+          "score": 0.830363129686855
+        },
+        {
+          "rank": 5,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1,
+          "score": 0.8243234780112415
+        },
+        {
+          "rank": 6,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 1,
+          "score": 0.8234732678395135
+        },
+        {
+          "rank": 7,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 2,
+          "score": 0.823227970489374
+        },
+        {
+          "rank": 8,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 4,
+          "score": 0.822734345089942
+        },
+        {
+          "rank": 9,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 2,
+          "score": 0.8213857877419848
+        },
+        {
+          "rank": 10,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 6,
+          "score": 0.8208347079295928
+        }
+      ]
+    },
+    {
+      "id": "GS037",
+      "question": "How many application rounds are described in the National Overseas Scholarship timeline?",
+      "expected_sources": [
+        {
+          "document": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 18
+        }
+      ],
+      "first_relevant_rank": null,
+      "recall_at_5": false,
+      "recall_at_10": false,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 4,
+          "score": 0.8293540093991193
+        },
+        {
+          "rank": 2,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 4,
+          "score": 0.8292182283133506
+        },
+        {
+          "rank": 3,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 17,
+          "score": 0.8192319362279723
+        },
+        {
+          "rank": 4,
+          "source": "DEPDGuidelines.txt",
+          "page": 9,
+          "score": 0.8172833390367877
+        },
+        {
+          "rank": 5,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 1,
+          "score": 0.8152242339777898
+        },
+        {
+          "rank": 6,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 18,
+          "score": 0.8143381972615023
+        },
+        {
+          "rank": 7,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 3,
+          "score": 0.8116785601299157
+        },
+        {
+          "rank": 8,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 3,
+          "score": 0.8115538283261622
+        },
+        {
+          "rank": 9,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 3,
+          "score": 0.811437347061151
+        },
+        {
+          "rank": 10,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 25,
+          "score": 0.8110891998025065
+        }
+      ]
+    },
+    {
+      "id": "GS038",
+      "question": "How long is the portal open for applications in each National Overseas Scholarship round, according to the tentative timeline?",
+      "expected_sources": [
+        {
+          "document": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 18
+        }
+      ],
+      "first_relevant_rank": 8,
+      "recall_at_5": false,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 4,
+          "score": 0.8555303053806647
+        },
+        {
+          "rank": 2,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 25,
+          "score": 0.8406440308830602
+        },
+        {
+          "rank": 3,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 4,
+          "score": 0.8394634613001819
+        },
+        {
+          "rank": 4,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 3,
+          "score": 0.833699148758468
+        },
+        {
+          "rank": 5,
+          "source": "MORB_GL.txt",
+          "page": 13,
+          "score": 0.8320279719123331
+        },
+        {
+          "rank": 6,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 35,
+          "score": 0.8294677807635145
+        },
+        {
+          "rank": 7,
+          "source": "CSSS_GUIDLINES_07022024_updated.txt",
+          "page": 3,
+          "score": 0.8289413885487922
+        },
+        {
+          "rank": 8,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 18,
+          "score": 0.8285484534605798
+        },
+        {
+          "rank": 9,
+          "source": "DEPDGuidelines.txt",
+          "page": 29,
+          "score": 0.8236609074580397
+        },
+        {
+          "rank": 10,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 12,
+          "score": 0.8215465045113349
+        }
+      ]
+    },
+    {
+      "id": "GS039",
+      "question": "Which groups are covered by the PM-YASASVI umbrella scheme?",
+      "expected_sources": [
+        {
+          "document": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 1
+        }
+      ],
+      "first_relevant_rank": 2,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 2,
+          "score": 0.8674564369620743
+        },
+        {
+          "rank": 2,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 1,
+          "score": 0.8407659735737864
+        },
+        {
+          "rank": 3,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 1,
+          "score": 0.8099059290496117
+        },
+        {
+          "rank": 4,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 2,
+          "score": 0.8093761946018295
+        },
+        {
+          "rank": 5,
+          "source": "G_1197_3001.txt",
+          "page": 2,
+          "score": 0.8082941568799679
+        },
+        {
+          "rank": 6,
+          "source": "MoMA_Post_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.8075342525262295
+        },
+        {
+          "rank": 7,
+          "source": "CSSS_GUIDLINES_07022024_updated.txt",
+          "page": 1,
+          "score": 0.8065071691674264
+        },
+        {
+          "rank": 8,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 2,
+          "score": 0.8018718425845035
+        },
+        {
+          "rank": 9,
+          "source": "PM_USPY(SSSJKL)SchemeSpecifications.txt",
+          "page": 1,
+          "score": 0.8015160456806473
+        },
+        {
+          "rank": 10,
+          "source": "MoMA_Pre_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.8001686205247863
+        }
+      ]
+    },
+    {
+      "id": "GS040",
+      "question": "What is the annual family-income ceiling for the PM-YASASVI Pre-Matric component for OBC, EBC and DNT students?",
+      "expected_sources": [
+        {
+          "document": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 3
+        }
+      ],
+      "first_relevant_rank": 3,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 2,
+          "score": 0.8612195647403775
+        },
+        {
+          "rank": 2,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 1,
+          "score": 0.8575520039293764
+        },
+        {
+          "rank": 3,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 3,
+          "score": 0.8538073011059832
+        },
+        {
+          "rank": 4,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 33,
+          "score": 0.8519642505824347
+        },
+        {
+          "rank": 5,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 2,
+          "score": 0.8394927134024234
+        },
+        {
+          "rank": 6,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 18,
+          "score": 0.8381733873353552
+        },
+        {
+          "rank": 7,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 30,
+          "score": 0.8380863301274647
+        },
+        {
+          "rank": 8,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 4,
+          "score": 0.8370453847053753
+        },
+        {
+          "rank": 9,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 3,
+          "score": 0.8337722425938083
+        },
+        {
+          "rank": 10,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 3,
+          "score": 0.8335922542971225
+        }
+      ]
+    },
+    {
+      "id": "GS041",
+      "question": "What happens if a student repeats the same class under the PM-YASASVI Pre-Matric component?",
+      "expected_sources": [
+        {
+          "document": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 6
+        }
+      ],
+      "first_relevant_rank": null,
+      "recall_at_5": false,
+      "recall_at_10": false,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 14,
+          "score": 0.8301039647662178
+        },
+        {
+          "rank": 2,
+          "source": "DEPDGuidelines.txt",
+          "page": 24,
+          "score": 0.8251908425109092
+        },
+        {
+          "rank": 3,
+          "source": "DEPDGuidelines.txt",
+          "page": 19,
+          "score": 0.8216369691412034
+        },
+        {
+          "rank": 4,
+          "source": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 2,
+          "score": 0.8197503115834017
+        },
+        {
+          "rank": 5,
+          "source": "DEPDGuidelines.txt",
+          "page": 18,
+          "score": 0.8172670406844139
+        },
+        {
+          "rank": 6,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 2,
+          "score": 0.8160921064459501
+        },
+        {
+          "rank": 7,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 33,
+          "score": 0.8148346797530016
+        },
+        {
+          "rank": 8,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 1,
+          "score": 0.8147687020498154
+        },
+        {
+          "rank": 9,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 14,
+          "score": 0.8147064484419244
+        },
+        {
+          "rank": 10,
+          "source": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 10,
+          "score": 0.8142472322675391
+        }
+      ]
+    },
+    {
+      "id": "GS042",
+      "question": "How are applications verified under the PM-YASASVI online process?",
+      "expected_sources": [
+        {
+          "document": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 9
+        }
+      ],
+      "first_relevant_rank": null,
+      "recall_at_5": false,
+      "recall_at_10": false,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "MORB_GL.txt",
+          "page": 5,
+          "score": 0.8416051926716804
+        },
+        {
+          "rank": 2,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 21,
+          "score": 0.8345152638741034
+        },
+        {
+          "rank": 3,
+          "source": "DEPDGuidelines.txt",
+          "page": 23,
+          "score": 0.8325639302840424
+        },
+        {
+          "rank": 4,
+          "source": "MORB_GL.txt",
+          "page": 6,
+          "score": 0.830571720293656
+        },
+        {
+          "rank": 5,
+          "source": "MORB_GL.txt",
+          "page": 23,
+          "score": 0.8305591755600571
+        },
+        {
+          "rank": 6,
+          "source": "NEC_1234_G.txt",
+          "page": 9,
+          "score": 0.8296389172603148
+        },
+        {
+          "rank": 7,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 35,
+          "score": 0.8295722899077871
+        },
+        {
+          "rank": 8,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 3,
+          "score": 0.8294290646892639
+        },
+        {
+          "rank": 9,
+          "source": "G_1197_3001.txt",
+          "page": 8,
+          "score": 0.8291012160307036
+        },
+        {
+          "rank": 10,
+          "source": "G_1197_3001.txt",
+          "page": 9,
+          "score": 0.828119558385261
+        }
+      ]
+    },
+    {
+      "id": "GS043",
+      "question": "Where can a student use the SC Post-Matric Scholarship under the supplied guideline?",
+      "expected_sources": [
+        {
+          "document": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 2
+        }
+      ],
+      "first_relevant_rank": null,
+      "recall_at_5": false,
+      "recall_at_10": false,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 18,
+          "score": 0.856781547094109
+        },
+        {
+          "rank": 2,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 5,
+          "score": 0.8532407798452094
+        },
+        {
+          "rank": 3,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 16,
+          "score": 0.852054360498101
+        },
+        {
+          "rank": 4,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 7,
+          "score": 0.8489334367840958
+        },
+        {
+          "rank": 5,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1,
+          "score": 0.8477401736848531
+        },
+        {
+          "rank": 6,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 11,
+          "score": 0.8462751222488578
+        },
+        {
+          "rank": 7,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 17,
+          "score": 0.8462432015208095
+        },
+        {
+          "rank": 8,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 1,
+          "score": 0.8454849933476432
+        },
+        {
+          "rank": 9,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 8,
+          "score": 0.8441257905789941
+        },
+        {
+          "rank": 10,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1,
+          "score": 0.8417323556807728
+        }
+      ]
+    },
+    {
+      "id": "GS044",
+      "question": "What institutional code must a college have to be eligible under the SC Post-Matric Scholarship guideline?",
+      "expected_sources": [
+        {
+          "document": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 3
+        }
+      ],
+      "first_relevant_rank": 5,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1,
+          "score": 0.8383693587211734
+        },
+        {
+          "rank": 2,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 18,
+          "score": 0.8357757082226013
+        },
+        {
+          "rank": 3,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 5,
+          "score": 0.8343285136095074
+        },
+        {
+          "rank": 4,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 14,
+          "score": 0.8327446989359799
+        },
+        {
+          "rank": 5,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 3,
+          "score": 0.8325560676538935
+        },
+        {
+          "rank": 6,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 16,
+          "score": 0.8322704971807074
+        },
+        {
+          "rank": 7,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 7,
+          "score": 0.8307808305161088
+        },
+        {
+          "rank": 8,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 17,
+          "score": 0.8307452393095398
+        },
+        {
+          "rank": 9,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 8,
+          "score": 0.8297144783973092
+        },
+        {
+          "rank": 10,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1,
+          "score": 0.8273981664096011
+        }
+      ]
+    },
+    {
+      "id": "GS045",
+      "question": "Can an SC Post-Matric Scholarship holder simultaneously receive another scholarship or stipend?",
+      "expected_sources": [
+        {
+          "document": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 5
+        }
+      ],
+      "first_relevant_rank": 2,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 15,
+          "score": 0.8596590036722727
+        },
+        {
+          "rank": 2,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 5,
+          "score": 0.8573221384983766
+        },
+        {
+          "rank": 3,
+          "source": "DEPDGuidelines.txt",
+          "page": 18,
+          "score": 0.8572457774881408
+        },
+        {
+          "rank": 4,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 5,
+          "score": 0.855551681927611
+        },
+        {
+          "rank": 5,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1,
+          "score": 0.8512262716093024
+        },
+        {
+          "rank": 6,
+          "source": "DEPDGuidelines.txt",
+          "page": 10,
+          "score": 0.8469166465647708
+        },
+        {
+          "rank": 7,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 18,
+          "score": 0.8454225121970969
+        },
+        {
+          "rank": 8,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 8,
+          "score": 0.8452734320657882
+        },
+        {
+          "rank": 9,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 14,
+          "score": 0.8452523016956811
+        },
+        {
+          "rank": 10,
+          "source": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 2,
+          "score": 0.8440412220273628
+        }
+      ]
+    },
+    {
+      "id": "GS046",
+      "question": "What does a Freeship Card allow an eligible SC student to do?",
+      "expected_sources": [
+        {
+          "document": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 4
+        }
+      ],
+      "first_relevant_rank": null,
+      "recall_at_5": false,
+      "recall_at_10": false,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 9,
+          "score": 0.8315952148947927
+        },
+        {
+          "rank": 2,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 10,
+          "score": 0.8268747264221911
+        },
+        {
+          "rank": 3,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 19,
+          "score": 0.8188140350874595
+        },
+        {
+          "rank": 4,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 18,
+          "score": 0.8147896199288105
+        },
+        {
+          "rank": 5,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 19,
+          "score": 0.8121762562479843
+        },
+        {
+          "rank": 6,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 16,
+          "score": 0.8067738325810591
+        },
+        {
+          "rank": 7,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 13,
+          "score": 0.8020536117377972
+        },
+        {
+          "rank": 8,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 18,
+          "score": 0.8004983064056727
+        },
+        {
+          "rank": 9,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 18,
+          "score": 0.7997131030454622
+        },
+        {
+          "rank": 10,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 3,
+          "score": 0.7984926228963057
+        }
+      ]
+    },
+    {
+      "id": "GS047",
+      "question": "How many fresh scholarships per year are provided for under the PM-USP Special Scholarship Scheme for J&K and Ladakh?",
+      "expected_sources": [
+        {
+          "document": "PM_USPY(SSSJKL)SchemeSpecifications.txt",
+          "page": 1
+        }
+      ],
+      "first_relevant_rank": 1,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "PM_USPY(SSSJKL)SchemeSpecifications.txt",
+          "page": 1,
+          "score": 0.8872445512590184
+        },
+        {
+          "rank": 2,
+          "source": "PM_USPY(SSSJKL)SchemeSpecifications.txt",
+          "page": 4,
+          "score": 0.8453220433344324
+        },
+        {
+          "rank": 3,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 2,
+          "score": 0.8447401567177365
+        },
+        {
+          "rank": 4,
+          "source": "CSSS_GUIDLINES_07022024_updated.txt",
+          "page": 1,
+          "score": 0.8437467002574862
+        },
+        {
+          "rank": 5,
+          "source": "NEC_1234_G.txt",
+          "page": 5,
+          "score": 0.8383644945886841
+        },
+        {
+          "rank": 6,
+          "source": "NEC_1234_G.txt",
+          "page": 12,
+          "score": 0.8372172140280976
+        },
+        {
+          "rank": 7,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 10,
+          "score": 0.8337373445888678
+        },
+        {
+          "rank": 8,
+          "source": "G_1197_3001.txt",
+          "page": 2,
+          "score": 0.830570283334813
+        },
+        {
+          "rank": 9,
+          "source": "MoMA_Pre_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.827647254042087
+        },
+        {
+          "rank": 10,
+          "source": "PM_USPY(SSSJKL)SchemeSpecifications.txt",
+          "page": 2,
+          "score": 0.8273413934506
+        }
+      ]
+    },
+    {
+      "id": "GS048",
+      "question": "What is the annual maintenance allowance under the PM-USP Special Scholarship Scheme?",
+      "expected_sources": [
+        {
+          "document": "PM_USPY(SSSJKL)SchemeSpecifications.txt",
+          "page": 2
+        }
+      ],
+      "first_relevant_rank": null,
+      "recall_at_5": false,
+      "recall_at_10": false,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "DEPDGuidelines.txt",
+          "page": 15,
+          "score": 0.8418231388994102
+        },
+        {
+          "rank": 2,
+          "source": "DEPDGuidelines.txt",
+          "page": 26,
+          "score": 0.8390231375823979
+        },
+        {
+          "rank": 3,
+          "source": "DEPDGuidelines.txt",
+          "page": 33,
+          "score": 0.833751357545699
+        },
+        {
+          "rank": 4,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 11,
+          "score": 0.8308224407815245
+        },
+        {
+          "rank": 5,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 12,
+          "score": 0.8300067341395692
+        },
+        {
+          "rank": 6,
+          "source": "PM_USPY(SSSJKL)SchemeSpecifications.txt",
+          "page": 1,
+          "score": 0.827861751520903
+        },
+        {
+          "rank": 7,
+          "source": "MoMA_MCM_2018-20.txt",
+          "page": 2,
+          "score": 0.8268868908572814
+        },
+        {
+          "rank": 8,
+          "source": "PM_USPY(SSSJKL)SchemeSpecifications.txt",
+          "page": 1,
+          "score": 0.821627353585711
+        },
+        {
+          "rank": 9,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 7,
+          "score": 0.8214025063338168
+        },
+        {
+          "rank": 10,
+          "source": "Labour_Ministry_Guidelines_of_scholarhsips schemes.txt",
+          "page": 1,
+          "score": 0.8198374011144194
+        }
+      ]
+    },
+    {
+      "id": "GS049",
+      "question": "Are students admitted through management quota eligible under the PM-USP Special Scholarship Scheme?",
+      "expected_sources": [
+        {
+          "document": "PM_USPY(SSSJKL)SchemeSpecifications.txt",
+          "page": 2
+        }
+      ],
+      "first_relevant_rank": null,
+      "recall_at_5": false,
+      "recall_at_10": false,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 18,
+          "score": 0.8548531862939743
+        },
+        {
+          "rank": 2,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1,
+          "score": 0.8435204687886599
+        },
+        {
+          "rank": 3,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1,
+          "score": 0.825205096376701
+        },
+        {
+          "rank": 4,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 15,
+          "score": 0.8251965518371687
+        },
+        {
+          "rank": 5,
+          "source": "CSSS_GUIDLINES_07022024_updated.txt",
+          "page": 1,
+          "score": 0.824869237696523
+        },
+        {
+          "rank": 6,
+          "source": "PM_USPY(SSSJKL)SchemeSpecifications.txt",
+          "page": 1,
+          "score": 0.8235084864074074
+        },
+        {
+          "rank": 7,
+          "source": "MORB_GL.txt",
+          "page": 2,
+          "score": 0.8221574888992627
+        },
+        {
+          "rank": 8,
+          "source": "MoMA_MCM_2018-20.txt",
+          "page": 1,
+          "score": 0.821903460303463
+        },
+        {
+          "rank": 9,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 2,
+          "score": 0.8218625578171821
+        },
+        {
+          "rank": 10,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 2,
+          "score": 0.820252673988982
+        }
+      ]
+    },
+    {
+      "id": "GS050",
+      "question": "Can a student pursuing postgraduate studies receive the PM-USP Special Scholarship for J&K and Ladakh?",
+      "expected_sources": [
+        {
+          "document": "PM_USPY(SSSJKL)SchemeSpecifications.txt",
+          "page": 2
+        }
+      ],
+      "first_relevant_rank": 2,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "PM_USPY(SSSJKL)SchemeSpecifications.txt",
+          "page": 1,
+          "score": 0.8788898946394887
+        },
+        {
+          "rank": 2,
+          "source": "PM_USPY(SSSJKL)SchemeSpecifications.txt",
+          "page": 2,
+          "score": 0.8493026864831
+        },
+        {
+          "rank": 3,
+          "source": "CSSS_GUIDLINES_07022024_updated.txt",
+          "page": 1,
+          "score": 0.8490082328750085
+        },
+        {
+          "rank": 4,
+          "source": "PM_USPY(SSSJKL)SchemeSpecifications.txt",
+          "page": 4,
+          "score": 0.8471230954580466
+        },
+        {
+          "rank": 5,
+          "source": "PM_USPY(SSSJKL)SchemeSpecifications.txt",
+          "page": 3,
+          "score": 0.8459278850267173
+        },
+        {
+          "rank": 6,
+          "source": "PM_USPY(SSSJKL)SchemeSpecifications.txt",
+          "page": 7,
+          "score": 0.8428953598370589
+        },
+        {
+          "rank": 7,
+          "source": "G_1197_3001.txt",
+          "page": 1,
+          "score": 0.8405758366608524
+        },
+        {
+          "rank": 8,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 13,
+          "score": 0.8395162268429955
+        },
+        {
+          "rank": 9,
+          "source": "G_1197_3001.txt",
+          "page": 2,
+          "score": 0.838307520554173
+        },
+        {
+          "rank": 10,
+          "source": "DEPDGuidelines.txt",
+          "page": 18,
+          "score": 0.8377059448800451
+        }
+      ]
+    },
+    {
+      "id": "GS051",
+      "question": "Which classes are covered by the Pre-Matric Scholarship component for SC students?",
+      "expected_sources": [
+        {
+          "document": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 3
+        }
+      ],
+      "first_relevant_rank": 5,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 2,
+          "score": 0.849637834483165
+        },
+        {
+          "rank": 2,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1,
+          "score": 0.8393761659997656
+        },
+        {
+          "rank": 3,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1,
+          "score": 0.8351253424249718
+        },
+        {
+          "rank": 4,
+          "source": "DEPDGuidelines.txt",
+          "page": 14,
+          "score": 0.8324872276880693
+        },
+        {
+          "rank": 5,
+          "source": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 3,
+          "score": 0.8301161953962328
+        },
+        {
+          "rank": 6,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 3,
+          "score": 0.8292206506060025
+        },
+        {
+          "rank": 7,
+          "source": "MoMA_Pre_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.828906085800919
+        },
+        {
+          "rank": 8,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 3,
+          "score": 0.8284713332577083
+        },
+        {
+          "rank": 9,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 2,
+          "score": 0.8251992101892385
+        },
+        {
+          "rank": 10,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 2,
+          "score": 0.8250089313468504
+        }
+      ]
+    },
+    {
+      "id": "GS052",
+      "question": "Is there a family-income ceiling for the component for children of parents/guardians engaged in unclean and hazardous occupations?",
+      "expected_sources": [
+        {
+          "document": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 4
+        }
+      ],
+      "first_relevant_rank": 7,
+      "recall_at_5": false,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 3,
+          "score": 0.8314925540511793
+        },
+        {
+          "rank": 2,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 15,
+          "score": 0.8293829135101183
+        },
+        {
+          "rank": 3,
+          "source": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 2,
+          "score": 0.8257597829078596
+        },
+        {
+          "rank": 4,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 18,
+          "score": 0.8189484044885941
+        },
+        {
+          "rank": 5,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 3,
+          "score": 0.8167280222878673
+        },
+        {
+          "rank": 6,
+          "source": "Labour_Ministry_Guidelines_of_scholarhsips schemes.txt",
+          "page": 1,
+          "score": 0.813750972452833
+        },
+        {
+          "rank": 7,
+          "source": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 4,
+          "score": 0.8124298967116959
+        },
+        {
+          "rank": 8,
+          "source": "DEPDGuidelines.txt",
+          "page": 10,
+          "score": 0.8093513154208791
+        },
+        {
+          "rank": 9,
+          "source": "DEPDGuidelines.txt",
+          "page": 11,
+          "score": 0.8086373424129796
+        },
+        {
+          "rank": 10,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 11,
+          "score": 0.8039808872572487
+        }
+      ]
+    },
+    {
+      "id": "GS053",
+      "question": "What annual academic allowance is specified for day scholars and hostellers under the SC Pre-Matric scheme from 2022-23?",
+      "expected_sources": [
+        {
+          "document": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 6
+        }
+      ],
+      "first_relevant_rank": 1,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 6,
+          "score": 0.8616778353513379
+        },
+        {
+          "rank": 2,
+          "source": "DEPDGuidelines.txt",
+          "page": 15,
+          "score": 0.8592054544542638
+        },
+        {
+          "rank": 3,
+          "source": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 2,
+          "score": 0.851146704093785
+        },
+        {
+          "rank": 4,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 9,
+          "score": 0.8432801317383974
+        },
+        {
+          "rank": 5,
+          "source": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 10,
+          "score": 0.8412866667496826
+        },
+        {
+          "rank": 6,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 8,
+          "score": 0.8406520696703861
+        },
+        {
+          "rank": 7,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1,
+          "score": 0.8372119104173424
+        },
+        {
+          "rank": 8,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 7,
+          "score": 0.8347976587659314
+        },
+        {
+          "rank": 9,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 11,
+          "score": 0.832254819165329
+        },
+        {
+          "rank": 10,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 14,
+          "score": 0.8308191738376043
+        }
+      ]
+    },
+    {
+      "id": "GS054",
+      "question": "What is the annual family-income ceiling for the Top Class Scholarship for SC students applicable from 2025-26?",
+      "expected_sources": [
+        {
+          "document": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1
+        }
+      ],
+      "first_relevant_rank": 1,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1,
+          "score": 0.8696282133980163
+        },
+        {
+          "rank": 2,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 4,
+          "score": 0.8463151245609364
+        },
+        {
+          "rank": 3,
+          "source": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 4,
+          "score": 0.8445217191856056
+        },
+        {
+          "rank": 4,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 15,
+          "score": 0.8397366260444097
+        },
+        {
+          "rank": 5,
+          "source": "DEPDGuidelines.txt",
+          "page": 10,
+          "score": 0.8374044864839171
+        },
+        {
+          "rank": 6,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 1,
+          "score": 0.8370080734426827
+        },
+        {
+          "rank": 7,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 2,
+          "score": 0.835300811957784
+        },
+        {
+          "rank": 8,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 2,
+          "score": 0.8332992267801039
+        },
+        {
+          "rank": 9,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 18,
+          "score": 0.8325600192464526
+        },
+        {
+          "rank": 10,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 3,
+          "score": 0.8305209277096307
+        }
+      ]
+    },
+    {
+      "id": "GS055",
+      "question": "What academic allowance is specified for the first year and subsequent years under the Top Class SC scheme?",
+      "expected_sources": [
+        {
+          "document": "Top_Class_Education_Scheme_2018.txt",
+          "page": 3
+        }
+      ],
+      "first_relevant_rank": 2,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1,
+          "score": 0.8414967719069553
+        },
+        {
+          "rank": 2,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 3,
+          "score": 0.8258131684039999
+        },
+        {
+          "rank": 3,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 5,
+          "score": 0.8246710844147629
+        },
+        {
+          "rank": 4,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 4,
+          "score": 0.8209238901457012
+        },
+        {
+          "rank": 5,
+          "source": "DEPDGuidelines.txt",
+          "page": 10,
+          "score": 0.8183553402821142
+        },
+        {
+          "rank": 6,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 2,
+          "score": 0.8181809280220796
+        },
+        {
+          "rank": 7,
+          "source": "DEPDGuidelines_1.txt",
+          "page": 9,
+          "score": 0.8171654038543198
+        },
+        {
+          "rank": 8,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 7,
+          "score": 0.81674081434627
+        },
+        {
+          "rank": 9,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 3,
+          "score": 0.8131385960753381
+        },
+        {
+          "rank": 10,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 1,
+          "score": 0.8127612303230305
+        }
+      ]
+    },
+    {
+      "id": "GS056",
+      "question": "What happens if a selected student changes their institution under the Top Class SC scheme?",
+      "expected_sources": [
+        {
+          "document": "Top_Class_Education_Scheme_2018.txt",
+          "page": 2
+        }
+      ],
+      "first_relevant_rank": 1,
+      "recall_at_5": true,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 2,
+          "score": 0.8297074891005871
+        },
+        {
+          "rank": 2,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1,
+          "score": 0.8263167720946234
+        },
+        {
+          "rank": 3,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 5,
+          "score": 0.8197208218038208
+        },
+        {
+          "rank": 4,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 4,
+          "score": 0.8188960648867032
+        },
+        {
+          "rank": 5,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 7,
+          "score": 0.8187974510162868
+        },
+        {
+          "rank": 6,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 1,
+          "score": 0.8177221608908154
+        },
+        {
+          "rank": 7,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 34,
+          "score": 0.8165615094319161
+        },
+        {
+          "rank": 8,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 2,
+          "score": 0.8152181191967145
+        },
+        {
+          "rank": 9,
+          "source": "CENTRAL SECTOR SCHEME OF TOP CLASS EDUCATION IN COLLEGE FOR\nOBC, EBC AND DNT STUDENTS.txt",
+          "page": 1,
+          "score": 0.8135573031802451
+        },
+        {
+          "rank": 10,
+          "source": "Top_Class_Education_Scheme_2018.txt",
+          "page": 2,
+          "score": 0.8123843323128987
+        }
+      ]
+    },
+    {
+      "id": "GS057",
+      "question": "Compare the annual family-income ceilings for the minority Pre-Matric, minority Post-Matric and Merit-cum-Means schemes in the supplied guidelines.",
+      "expected_sources": [
+        {
+          "document": "MoMA_Pre_Matric_2018-20.txt",
+          "page": 1
+        },
+        {
+          "document": "MoMA_Post_Matric_2018-20.txt",
+          "page": 1
+        },
+        {
+          "document": "MoMA_MCM_2018-20.txt",
+          "page": 1
+        }
+      ],
+      "first_relevant_rank": 8,
+      "recall_at_5": false,
+      "recall_at_10": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 3,
+          "score": 0.8052783740564255
+        },
+        {
+          "rank": 2,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 18,
+          "score": 0.8028596815179772
+        },
+        {
+          "rank": 3,
+          "source": "DEPDGuidelines.txt",
+          "page": 14,
+          "score": 0.8020791467472493
+        },
+        {
+          "rank": 4,
+          "source": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 1,
+          "score": 0.8002745617668707
+        },
+        {
+          "rank": 5,
+          "source": "MoMA_MCM_2018-20.txt",
+          "page": 4,
+          "score": 0.7976664213927894
+        },
+        {
+          "rank": 6,
+          "source": "DEPDGuidelines.txt",
+          "page": 4,
+          "score": 0.7945210366938598
+        },
+        {
+          "rank": 7,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 15,
+          "score": 0.7934766251475853
+        },
+        {
+          "rank": 8,
+          "source": "MoMA_Pre_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.7912930985668696
+        },
+        {
+          "rank": 9,
+          "source": "DEPDGuidelines.txt",
+          "page": 15,
+          "score": 0.7888346309587156
+        },
+        {
+          "rank": 10,
+          "source": "MoMA_Post_Matric_2018-20.txt",
+          "page": 1,
+          "score": 0.7873647762500569
+        }
+      ]
+    },
+    {
+      "id": "GS058",
+      "question": "A student has family income of ₹5 lakh. Is the student eligible for the ST National Fellowship and the separate ST National Scholarship?",
+      "expected_sources": [
+        {
+          "document": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 5
+        }
+      ],
+      "first_relevant_rank": null,
+      "recall_at_5": false,
+      "recall_at_10": false,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 17,
+          "score": 0.8605938350182555
+        },
+        {
+          "rank": 2,
+          "source": "PRE- MATRIC SCHOLARSHIPS\nSCHEME\nFOR SCHEDULED CASTES & OTHERS.txt",
+          "page": 4,
+          "score": 0.8604443648347172
+        },
+        {
+          "rank": 3,
+          "source": "PM YOUNG ACHIEVERS SCHOLARSHIP\nAWARD SCHEME FOR VIBRANT INDIA FOR\nOBCs AND OTHERS (PM –YASASVI).txt",
+          "page": 15,
+          "score": 0.8577187737152094
+        },
+        {
+          "rank": 4,
+          "source": "ANNEXUREIGuidelinesofNationalFellowshipnScholarship04062025.txt",
+          "page": 4,
+          "score": 0.8571703540704603
+        },
+        {
+          "rank": 5,
+          "source": "PMS_for_SCs_Scheme_Guidelines.txt",
+          "page": 5,
+          "score": 0.8567975522156894
+        },
+        {
+          "rank": 6,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 4,
+          "score": 0.8513181389426222
+        },
+        {
+          "rank": 7,
+          "source": "National Overseas Scholarship Scheme for SC etc. Candidates\n(Applicable from the year 2026-27).txt",
+          "page": 3,
+          "score": 0.8491466730327992
+        },
+        {
+          "rank": 8,
+          "source": "DEPDGuidelines.txt",
+          "page": 10,
+          "score": 0.8477852957334483
+        },
+        {
+          "rank": 9,
+          "source": "PM_USPY(SSSJKL)SchemeSpecifications.txt",
+          "page": 7,
+          "score": 0.8474758903465651
+        },
+        {
+          "rank": 10,
+          "source": "MoMA_Pre_Matric_2018-20.txt",
+          "page": 5,
+          "score": 0.8454446633953341
+        }
+      ]
+    }
+  ]
+}

@@ -1,17 +1,20 @@
+
 import json
 from pathlib import Path
+
 import numpy as np
 from fastembed import TextEmbedding
 
-INPUT_FILE = Path("Data/Chunks/chunks.json")
+INPUT_FILE = Path("Data/Chunks/hybrid_chunks_v1_draft.json")
 OUTPUT_DIR = Path("Data/Embeddings")
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
-OUTPUT_FILE = OUTPUT_DIR / "embeddings.npz"
-METADATA_FILE = OUTPUT_DIR / "metadata.json"
+OUTPUT_FILE = OUTPUT_DIR / "embeddings_hybrid_v1.npz"
+METADATA_FILE = OUTPUT_DIR / "metadata_hybrid_v1.json"
 
 MODEL_NAME = "intfloat/multilingual-e5-large"
 BATCH_SIZE = 4
+
 
 def main():
     with INPUT_FILE.open("r", encoding="utf-8") as file:
@@ -20,11 +23,15 @@ def main():
     if not chunks:
         raise ValueError("No chunks found.")
 
-    print(f"Loaded {len(chunks)} chunks.")
+    chunk_ids = [chunk["chunk_id"] for chunk in chunks]
+
+    if len(chunk_ids) != len(set(chunk_ids)):
+        raise ValueError("Duplicate chunk IDs found.")
+
+    print(f"Loaded {len(chunks)} hybrid chunks.")
     print(f"Loading model: {MODEL_NAME}")
 
     model = TextEmbedding(model_name=MODEL_NAME)
-
     all_embeddings = []
 
     for start in range(0, len(chunks), BATCH_SIZE):
@@ -36,6 +43,7 @@ def main():
         ]
 
         embeddings = list(model.embed(texts))
+
         all_embeddings.extend(
             np.asarray(embedding, dtype=np.float32)
             for embedding in embeddings
@@ -48,17 +56,16 @@ def main():
 
     embedding_matrix = np.stack(all_embeddings)
 
-    metadata = [
-        {
-            "chunk_id": chunk["chunk_id"],
-            "source": chunk["source"],
-            "chunk_index": chunk["chunk_index"],
-            "start_word": chunk["start_word"],
-            "end_word": chunk["end_word"],
-            "text": chunk["text"],
-        }
-        for chunk in chunks
-    ]
+    if embedding_matrix.shape[0] != len(chunks):
+        raise ValueError("Embedding count does not match chunk count.")
+
+    if embedding_matrix.shape[1] != 1024:
+        raise ValueError(
+            f"Unexpected embedding dimension: {embedding_matrix.shape[1]}"
+        )
+
+    # Preserve all metadata, including hybrid-specific fields.
+    metadata = chunks
 
     np.savez_compressed(
         OUTPUT_FILE,
@@ -68,11 +75,12 @@ def main():
     with METADATA_FILE.open("w", encoding="utf-8") as file:
         json.dump(metadata, file, ensure_ascii=False, indent=2)
 
-    print("\nEmbedding generation completed.")
+    print("\nHybrid embedding generation completed.")
     print("Chunks:", len(chunks))
-    print("Dimensions:", embedding_matrix.shape[1])
+    print("Embedding shape:", embedding_matrix.shape)
     print("Embeddings saved to:", OUTPUT_FILE)
     print("Metadata saved to:", METADATA_FILE)
+
 
 if __name__ == "__main__":
     main()

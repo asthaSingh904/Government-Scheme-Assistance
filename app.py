@@ -57,12 +57,11 @@ if uploaded:
 
             embedding_model = load_embedding_model()
             vectors = []
+            texts = ["passage: " + c["text"] for c in chunks]
 
-	    texts = ["passage: " + c["text"] for c in chunks]
-
-	    for i in range(0, len(texts), 4):
-   	 	batch = texts[i:i + 4]
-   	 	vectors.extend(embedding_model.passage_embed(batch))
+            for i in range(0, len(texts), 4):
+                batch = texts[i:i + 4]
+                vectors.extend(embedding_model.passage_embed(batch))
 
             client = QdrantClient(":memory:")
             collection = "uploaded_scheme"

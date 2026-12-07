@@ -1,3 +1,4 @@
+
 import json
 from pathlib import Path
 
@@ -6,10 +7,15 @@ from qdrant_client import QdrantClient, models
 
 BASE_DIR = Path(__file__).resolve().parent
 
-EMBEDDINGS_FILE = BASE_DIR / "Data/Embeddings/embeddings.npz"
-METADATA_FILE = BASE_DIR / "Data/Embeddings/metadata.json"
+EMBEDDINGS_FILE = (
+    BASE_DIR / "Data/Embeddings/embeddings_page_aware.npz"
+)
+METADATA_FILE = (
+    BASE_DIR / "Data/Embeddings/metadata_page_aware.json"
+)
 DB_DIR = BASE_DIR / "Data/Qdrant"
-COLLECTION_NAME = "government_schemes"
+
+COLLECTION_NAME = "government_schemes_page_aware"
 
 VECTOR_SIZE = 1024
 BATCH_SIZE = 32
@@ -18,7 +24,7 @@ BATCH_SIZE = 32
 def main():
     if not EMBEDDINGS_FILE.exists() or not METADATA_FILE.exists():
         raise FileNotFoundError(
-            "Embedding files are missing. Check Data/Embeddings/."
+            "Page-aware embedding files are missing."
         )
 
     with np.load(EMBEDDINGS_FILE) as data:
@@ -38,8 +44,10 @@ def main():
     client = QdrantClient(path=str(DB_DIR))
 
     if client.collection_exists(COLLECTION_NAME):
-        client.delete_collection(COLLECTION_NAME)
-        print("Removed the previous collection.")
+        raise RuntimeError(
+            f"Collection {COLLECTION_NAME} already exists. "
+            "Inspect it before deciding whether to replace it."
+        )
 
     client.create_collection(
         collection_name=COLLECTION_NAME,
@@ -70,6 +78,7 @@ def main():
         print(f"Imported {end}/{len(metadata)} chunks")
 
     info = client.get_collection(COLLECTION_NAME)
+
     print("\nQdrant setup completed.")
     print("Collection:", COLLECTION_NAME)
     print("Stored vectors:", info.points_count)
